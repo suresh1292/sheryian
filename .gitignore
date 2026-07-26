@@ -1,0 +1,28 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build / cache
+.angular/cache/
+dist/
+build/
+.cache/
+
+# DB storage (docker)
+docker/storage/
+**/docker/storage/
+*.ibd
+undo_*
+
+# Archives & OS
+*.zip
+*.rar
+*.7z
+.DS_Store
+Thumbs.db
+*.log
